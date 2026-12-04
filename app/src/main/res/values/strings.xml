@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Turnos · Calendario Laboral</string>
+    <string name="launcher_name">Turnos</string>
+    <string name="action_today">Hoy</string>
+    <string name="action_settings">Ajustes</string>
+    <string name="action_close">Cerrar</string>
+    <string name="action_done">Listo</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_undo">Deshacer</string>
+    <string name="saved_indicator">✓ Guardado</string>
+    <string name="cd_prev_month">Mes anterior</string>
+    <string name="cd_next_month">Mes siguiente</string>
+    <string name="cd_pick_month_year">Elegir mes y año</string>
+    <string name="cd_prev_year">Año anterior</string>
+    <string name="cd_next_year">Año siguiente</string>
+    <string name="cd_delete">Eliminar</string>
+    <string name="cd_remove_anchor">Quitar reinicio</string>
+    <string name="cd_decrease">Restar</string>
+    <string name="cd_increase">Sumar</string>
+    <string name="sheet_picker_title">Ir a…</string>
+    <string name="sheet_import_title">Importar respaldo</string>
+    <string name="sheet_import_sub">Reemplazará los datos actuales.</string>
+    <string name="sheet_paste_title">Pegar respaldo</string>
+    <string name="sheet_reset_title">¿Borrar todos los datos?</string>
+    <string name="sheet_reset_sub">Se eliminarán la pauta, los meses independientes, los reinicios, los descansos adicionales y los turnos extra. No se puede deshacer.</string>
+</resources>
